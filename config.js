@@ -31,7 +31,7 @@ const config = {
   masqr: {
     enabled: true,
     // Choose a built-in page. Per-cloak triggers override the shared trigger below.
-    decoy: "/default/",
+    decoy: "vercel-404",
     trigger: "secretzvi", // Shared phrase. Enter it anywhere on the decoy page to unlock.
     searchTrigger: "please", // Search-box phrase, separate from the typed trigger.
     cloaks: {
