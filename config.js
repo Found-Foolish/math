@@ -29,11 +29,11 @@ const config = {
   // Masqr
   // Restrict access to Interstellar using decoy pages and typed trigger phrases.
   masqr: {
-    enabled: false,
+    enabled: true,
     // Choose a built-in page. Per-cloak triggers override the shared trigger below.
     decoy: "/default/",
-    trigger: "james123", // Shared phrase. Enter it anywhere on the decoy page to unlock.
-    searchTrigger: "interstellar", // Search-box phrase, separate from the typed trigger.
+    trigger: "secretzvi", // Shared phrase. Enter it anywhere on the decoy page to unlock.
+    searchTrigger: "please", // Search-box phrase, separate from the typed trigger.
     cloaks: {
       default: { trigger: null }, // null inherits masqr.trigger; set a string to override it.
       nginx: { trigger: null },
